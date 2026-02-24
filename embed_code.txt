@@ -1,0 +1,9 @@
+Video URL:
+https://hashmrdonald.github.io/player/?list=https://raw.githubusercontent.com/hashmrdonald/c53e762bcf8aab3f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://hashmrdonald.github.io/player/?list=https://raw.githubusercontent.com/hashmrdonald/c53e762bcf8aab3f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Full]): https://user-images.lasyhost.tech/subtitles/bd65410b6a83f640f1dacd7ed6148ad7.ass
+  - eng (English [Forced]): https://user-images.lasyhost.tech/subtitles/61669e8f861653796259418a8ccd5e3c.ass

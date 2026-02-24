@@ -1,0 +1,98 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:50.38,0:00:55.79,sign_TimesNewRoman,Sign,0000,0000,0000,,{\clip(261,221,386,227)\pos(323,253)\3c&HFFFFFF&\shad0\blur2\bord3\fs25\fad(1603,1)\c&H25CAFB&}Sun Forest
+Dialogue: 0,0:00:50.38,0:00:55.79,sign_TimesNewRoman,Sign,0000,0000,0000,,{\clip(261,227,386,233)\pos(323,253)\3c&HFFFFFF&\shad0\blur2\bord3\fs25\fad(1603,1)\c&H30BBF4&}Sun Forest
+Dialogue: 0,0:00:50.38,0:00:55.79,sign_TimesNewRoman,Sign,0000,0000,0000,,{\clip(261,233,386,239)\pos(323,253)\3c&HFFFFFF&\shad0\blur2\bord3\fs25\fad(1603,1)\c&H3AACEC&}Sun Forest
+Dialogue: 0,0:00:50.38,0:00:55.79,sign_TimesNewRoman,Sign,0000,0000,0000,,{\clip(261,239,386,245)\pos(323,253)\3c&HFFFFFF&\shad0\blur2\bord3\fs25\fad(1603,1)\c&H449EE5&}Sun Forest
+Dialogue: 0,0:00:50.38,0:00:55.79,sign_TimesNewRoman,Sign,0000,0000,0000,,{\clip(261,245,386,251)\pos(323,253)\3c&HFFFFFF&\shad0\blur2\bord3\fs25\fad(1603,1)\c&H4F8FDE&}Sun Forest
+Dialogue: 0,0:00:50.38,0:00:55.79,sign_TimesNewRoman,Sign,0000,0000,0000,,{\clip(261,251,386,257)\pos(323,253)\3c&HFFFFFF&\shad0\blur2\bord3\fs25\fad(1603,1)\c&H5A80D6&}Sun Forest
+Dialogue: 0,0:00:50.38,0:00:55.79,sign_TimesNewRoman,Sign,0000,0000,0000,,{\clip(261,257,386,263)\pos(323,253)\3c&HFFFFFF&\shad0\blur2\bord3\fs25\fad(1603,1)\c&H6471CF&}Sun Forest
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(268,106,385,112)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2015E6&}Episode 07
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(268,112,385,118)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2E30EA&}Episode 07
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(268,118,385,124)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H3B4AEE&}Episode 07
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(268,124,385,130)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H4865F1&}Episode 07
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(268,130,385,136)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H5680F5&}Episode 07
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(172,233,470,239)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H1A10DF&}The Red Ranger and the Sun Forest
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(172,239,470,245)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H2626E3&}The Red Ranger and the Sun Forest
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(172,245,470,251)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H323DE8&}The Red Ranger and the Sun Forest
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(172,251,470,257)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H3E53EC&}The Red Ranger and the Sun Forest
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(172,257,470,263)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H4A6AF1&}The Red Ranger and the Sun Forest
+Dialogue: 0,0:02:50.07,0:02:54.03,sign_ArialBlack,,0000,0000,0000,,{\clip(172,263,470,269)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H5680F5&}The Red Ranger and the Sun Forest
+Dialogue: 0,0:03:07.02,0:03:11.23,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\c&H275DD0&\3c&HA3FFFC&\fad(2000,1)}Adhesive Squadron\N{\fnVerdana\fs40\3c&HF8FDFB&\4c&H8E422E&\shad3\c&H030DE4&}Kizuna Five
+Dialogue: 0,0:03:11.52,0:03:14.02,sign_TimesNewRoman,Sign,0000,0000,0000,,{\i1\an1\fs10\c&HE6E0DF&\bord2\fad(351,522)\fsp.4\pos(350,281.714)}Bed of Needles
+Dialogue: 0,0:03:23.62,0:03:25.12,sign_Verdana,Sign,0000,0000,0000,,{\an8\shad0}Kizuna Green: Kataoka Shuji
+Dialogue: 0,0:03:28.58,0:03:30.08,sign_Verdana,Sign,0000,0000,0000,,{\an8\shad0}Kizuna Blue: Banjoji Nagare
+Dialogue: 0,0:03:33.54,0:03:35.04,sign_Verdana,Sign,0000,0000,0000,,{\an8\shad0}Kizuna Pink: Aizawa Tsukasa
+Dialogue: 0,0:03:43.47,0:03:44.97,sign_Verdana,Sign,0000,0000,0000,,{\an8\shad0}Kizuna Yellow: Tobihoshi Emily
+Dialogue: 0,0:05:17.63,0:05:21.84,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\c&H275DD0&\3c&HA3FFFC&\fad(2000,1)\fs10}Adhesive Squadron\N{\fnVerdana\fs20\3c&HF8FDFB&\4c&H8E422E&\shad3\c&H030DE4&}Kizuna Five
+Dialogue: 0,0:05:17.63,0:05:21.84,sign_Verdana,Sign,0000,0000,0000,,{\i1\an7\frz-3.29\fs12\shad0\c&H423E91&\3c&HF0F3F0&\pos(268.571,80.429)}Emergency Adhesive Strips
+Dialogue: 0,0:05:17.63,0:05:21.84,sign_Verdana,Sign,0000,0000,0000,,{\i1\an1\frz-3.29\fs9\shad0\c&H0A1D09&\3c&HF460F1&\pos(305.285,286.286)}Durable{\c&HFFFFFF&}
+Dialogue: 0,0:05:17.63,0:05:21.84,sign_Verdana,Sign,0000,0000,0000,,{\i1\an1\frz-3.29\fs9\shad0\c&HFFFFFF&\3c&H13EA5E&\pos(353.714,289.572)}Gentle
+Dialogue: 0,0:08:52.65,0:08:55.26,sign_Verdana,,0000,0000,0000,,{\i1\shad3\3c&HFFFFFF&\c&HB223FF&\fad(731,1)\fs12\fs18\4c&HD273DA&\an8)}A{\c&H9425FF&}r{\c&H7727FF&}v{\c&H5929FF&}o{\c&H552EFF&}l{\c&H5132FF&}n{\c&H4E37FF&}-{\c&H4A3BFF&}S{\c&H4640FF&}t{\c&H4D41FF&}y{\c&H5541FF&}l{\c&H5C42FF&}e{\c&H8732FF&}\N{\c&HB223FF&}E{\c&H9A26FE&}m{\c&H8E29FE&}e{\c&H822CFF&}r{\c&H762FFF&}g{\c&H6524FF&}e{\c&H5419FF&}n{\c&H5D2BFF&}c{\c&H663DFE&}y {\c&H7861FE&}K{\c&H6B5CFE&}i{\c&H5F56FF&}z{\c&H5251FF&}u{\c&H5058FF&}n{\c&H4E5EFF&}a {\c&H4A6BFF&}W{\c&H40ADFF&}a{\c&H41B2FF&}r{\c&H41B7FF&}p{\c&H42BCFF&}!
+Dialogue: 0,0:08:59.36,0:09:02.16,sign_Verdana,text,0000,0000,0000,,{\i1\shad3\3c&HFFFFFF&\c&HB223FF&\fad(731,1)\fs32\4c&HD273DA&\pos(325,217.429)}B{\c&HC82FFF&}o{\c&HA840FF&}n{\c&H8850FF&}d {\c&H7653FF&}B{\c&H6D55FF&}i{\c&H6572FF&}n{\c&H5D8EFF&}d
+Dialogue: 0,0:10:04.89,0:10:08.60,sign_Verdana,Sign,0000,0000,0000,,{\fad(773,1)\an8\c&H7EFFFF&\shad0\fsp6}Sphinx Relief
+Dialogue: 0,0:11:40.78,0:11:43.28,sign_Verdana,Sign,0000,0000,0000,,{\fad(773,1)\an8\c&H7EFFFF&\shad0\fsp6}Scarab Relief
+Dialogue: 0,0:12:44.05,0:12:47.30,sign_Verdana,Sign,0000,0000,0000,,{\fad(773,1)\an8\c&H7EFFFF&\shad0\fsp6}Falcon Relief
+Dialogue: 0,0:13:46.26,0:13:49.99,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&H7B0404&\3c&HE0C8BC&\shad0\fs13\pos(317.142,77.714)}Sixth Holy Sword
+Dialogue: 0,0:13:46.72,0:13:49.99,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&H7B0404&\3c&HE0C8BC&\shad0\fs40\pos(322.856,197.714)\fsp6}Lustnoir
+Dialogue: 0,0:14:22.05,0:14:27.01,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H0B2A2E&\shad0\bord4\fad(1025,1)\pos(384.667,261)}A satchel-shaped transformation device passed onto\N the Sun Forest by Amen, an otherworld warrior.\N Is capable of storing the Relief Glyphs, items which\Nenable mode changes.
+Dialogue: 0,0:14:23.05,0:14:27.01,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H0B2A2E&\shad0\bord4\fad(1025,1)\pos(176.667,43)}By inserting these into the Horus Slot\N in the center of the Amen Buckle,\N a variety of alternate forms are accessible.
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs13\pos(91,110)\shad0\c&H91CA81&\3c&H5E7E7E&\fad(600,1)}Camel Relief
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs13\shad0\c&H91CA81&\3c&H5E7E7E&\fad(600,1)\pos(90,203)}Scarab Relief
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs13\shad0\c&H91CA81&\3c&H5E7E7E&\fad(600,1)\pos(187,204)}Falcon Relief
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs13\shad0\c&H91CA81&\3c&H5E7E7E&\fad(600,1)\pos(287,201)}Sphinx Relief
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs13\shad0\c&H91CA81&\3c&H5E7E7E&\fad(600,1)\pos(91,292)}Jackal Relief
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs13\shad0\c&H91CA81&\3c&H5E7E7E&\fad(600,1)\pos(187,293)}Pharaoh Relief
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs13\shad0\c&H91CA81&\3c&H5E7E7E&\fad(600,1)\pos(286,293)}Crocodile relief
+Dialogue: 0,0:14:24.43,0:14:27.01,sign_Verdana,Eyecatch 1,0000,0000,0000,,{\fs21\shad0\c&H91CA81&\3c&H153E2E&\fad(600,1)\pos(457,219)}Amen Buckle
+Dialogue: 0,0:14:28.93,0:14:32.02,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H04A776&\fs13\fad(1151,1)\blur2\c&H01EFD4&\an4\pos(500.134,198)}Birthday
+Dialogue: 0,0:14:29.01,0:14:32.02,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H8FCDAA&\fs9\fad(1151,1)\blur2\c&HDAFFFF&\an4\pos(526,213)}August 28th
+Dialogue: 0,0:14:29.31,0:14:32.02,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H04A776&\fs13\fad(1151,1)\blur2\c&H01EFD4&\an4\pos(493.134,233)}Talents:
+Dialogue: 0,0:14:29.35,0:14:32.02,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H8FCDAA&\fs9\fad(1151,1)\blur2\c&HDAFFFF&\an4\pos(536.134,252)}Hiding\N (Slacking)
+Dialogue: 0,0:14:29.64,0:14:32.02,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H04A776&\fs13\fad(1151,1)\blur2\c&H01EFD4&\an4\pos(492.134,273)}Hobbies:
+Dialogue: 0,0:14:29.68,0:14:32.02,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H8FCDAA&\fs9\fad(1151,1)\blur2\c&HCEF4FF&\an4\pos(520.134,286)}Hairstyling
+Dialogue: 0,0:14:29.97,0:14:32.02,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H299C5F&\fs15\fad(305,1)\blur2\fsp3\pos(477,157)}Raniya
+Dialogue: 0,0:14:59.22,0:14:59.88,sign_Verdana,Sign,0000,0000,0000,,{\an8\fs40\i1\c&H71BAF2&\fad(316,1)}Bond Merger
+Dialogue: 0,0:16:55.67,0:16:59.05,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\c&H0FEB98&\3c&HFFFFFF&\shad0\blur2\bord3\fs24\fad(1603,1)\pos(318.857,113.714)}The Elf Village of Lughsim
+
+ 
